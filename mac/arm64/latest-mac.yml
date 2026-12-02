@@ -1,8 +1,8 @@
-version: 0.1.13
+version: 0.1.14
 files:
-  - url: https://github.com/zylos-ai/openmax-computer-use-releases/releases/download/v0.1.13/OpenMaxComputerUse-0.1.13-mac-arm64.zip
-    sha512: BVPtj0emqk83vWZIpvvkoyvqCaT5KZPb6L7xgfiv5EzAjiXsUdmrVV9/KHuRB2jETwuoJhYEgyD2IJ6lPzaLKg==
-    size: 123512137
-path: https://github.com/zylos-ai/openmax-computer-use-releases/releases/download/v0.1.13/OpenMaxComputerUse-0.1.13-mac-arm64.zip
-sha512: BVPtj0emqk83vWZIpvvkoyvqCaT5KZPb6L7xgfiv5EzAjiXsUdmrVV9/KHuRB2jETwuoJhYEgyD2IJ6lPzaLKg==
-releaseDate: 2026-11-24T06:15:19Z
+  - url: https://github.com/zylos-ai/openmax-computer-use-releases/releases/download/v0.1.14/OpenMaxComputerUse-0.1.14-mac-arm64.zip
+    sha512: GUwl+lyPReN2kT5eh/QzoRzGui9mPVVU3epfuvgCW9t+iRt2iHqOxpH4CmQNx0AStPjVyQVat7auG+od4F5Iiw==
+    size: 123609178
+path: https://github.com/zylos-ai/openmax-computer-use-releases/releases/download/v0.1.14/OpenMaxComputerUse-0.1.14-mac-arm64.zip
+sha512: GUwl+lyPReN2kT5eh/QzoRzGui9mPVVU3epfuvgCW9t+iRt2iHqOxpH4CmQNx0AStPjVyQVat7auG+od4F5Iiw==
+releaseDate: 2026-12-02T05:36:13Z
